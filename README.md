@@ -4,10 +4,10 @@
 ## MEDIROZA GENERAL HOSPITAL – FULL PENETRATION TESTING PROJECT
 ### W4-PM-FINAL | CYBERSECURITY | NETWORKWALKS
 ### Project Information	Details
-| Pentester Name |	Kondwani Ngwenya |
+| Pentester Name |	Odesanmi Damilare |
 | :--- | :---|
 | Program/Batch	| Networkwalks – B084 |
-| Date	| 23 November 2026 |
+| Date	| 06 December 2026 |
 | Project	Week 4 |  Penetration Testing Project |
 | Client/Target |	Mediroza General Hospital |
 | Target Domain	| https://medirozahospital.com |
@@ -218,10 +218,10 @@ shareholder table evidence.
 
 ---
 END OF REPORT
-| Author:| Kondwani Ngwenya |
+| Author:| Odesanmi damilare |
 | :--- | :--- |
 | Program: |  Cybersecurity Program – Networkwalks |
-| Batch | B083 |
+| Batch | B084 |
 | Project: | Week 4 – Penetration Testing Project | 
 | Instructor: | Waqas Karim (CCIE) | 
 | Organization: | Networkwalks | 
